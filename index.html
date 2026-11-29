@@ -7,131 +7,230 @@
 
     <!-- Devicon -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@500;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
+<div class="progress" id="progress"></div>
+<div class="orb orb-1"></div>
+<div class="orb orb-2"></div>
+<div class="orb orb-3"></div>
+
+<header id="header">
     <nav>
-        <h2 class="logo">Welcome to My Portfolio<span>.</span></h2>
-        <ul>
+        <a href="#home" class="logo">Arup<span>.</span></a>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+        <ul id="navLinks">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#journey">Next Step</a></li>
             <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
+            <li><a href="#backend">Backend</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
 </header>
 
+<main>
+
 <section id="home" class="hero">
     <div class="hero-text">
-        <h1>Hi, I'm <span>Arup</span></h1>
-        <h3>Frontend Developer & CSE Student</h3>
-        <p>I build clean, responsive and modern web applications.</p>
-        <a href="#projects" class="btn">View Projects</a>
+        <p class="hello">Hello, I'm</p>
+        <h1>Arup</h1>
+        <h3>I'm a <span id="typed"></span><span class="cursor">|</span></h3>
+        <p class="lead">I build clean, responsive and modern web applications, and I'm now diving into backend development.</p>
+        <div class="hero-btns">
+            <a href="#backend" class="btn">What I'm learning</a>
+            <a href="#contact" class="btn ghost">Get in touch</a>
+        </div>
     </div>
     <div class="hero-img">
+        <div class="ring"></div>
         <img src="profile.jpg" alt="Profile Photo">
     </div>
 </section>
 
-<section id="about" class="section">
+<section id="about" class="section reveal">
     <h2>About Me</h2>
-    <p>
-        I am a Diploma CSE student passionate about Web Development and Data Structures.
-        I enjoy building user-friendly websites and solving coding problems on platforms like LeetCode.
+    <p class="about-text">
+        Hi, I am Arup Mondal, a student working to become a software development engineer.
     </p>
+    <div class="stats">
+        <div class="stat"><b>50+</b><span>LeetCode problems</span></div>
+        <div class="stat"><b>5</b><span>Languages used</span></div>
+        <div class="stat"><b>1</b><span>Goal: become a backend developer</span></div>
+    </div>
 </section>
 
-<section id="skills" class="section dark">
+<section id="education" class="section reveal">
+    <h2>Education</h2>
+
+    <div class="edu-wrap">
+
+        <div class="edu-card">
+            <span class="t-year">2024</span>
+            <h3>Madhyamik (10th)</h3>
+            <p>West Bengal Board of Secondary Education (WBBSE)</p>
+            <p class="t-score">Scored 87.53%</p>
+        </div>
+
+        <div class="edu-card tracker">
+            <div class="tr-head">
+                <div>
+                    <span class="t-year">2024 to June 2027 (expected)</span>
+                    <h3>Diploma in Computer Science & Technology (CST)</h3>
+                </div>
+                <div class="tr-badge">5 / 6 semesters</div>
+            </div>
+
+            <div class="track">
+                <div class="fill"></div>
+                <div class="marker">
+                    <span class="bubble">I'm here</span>
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+            </div>
+
+            <div class="sems">
+                <span class="done">Sem 1</span>
+                <span class="done">Sem 2</span>
+                <span class="done">Sem 3</span>
+                <span class="done">Sem 4</span>
+                <span class="current">Sem 5</span>
+                <span>Sem 6</span>
+            </div>
+
+            <div class="tr-foot">
+                <span>Started 2024</span>
+                <span>Ends June 2027</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="journey" class="section reveal">
+    <h2>Next Step</h2>
+
+    <div class="journey-card">
+        <div class="j-logo">
+            <img src="thoughtworks.png" alt="Thoughtworks logo"
+                 onerror="this.parentNode.textContent='TW';">
+        </div>
+        <div class="j-info">
+            <span class="j-badge">Upcoming</span>
+            <h3>STEP Intern at Thoughtworks</h3>
+            <p>Starting July 2027</p>
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="section dark reveal">
     <h2>Skills</h2>
-
     <div class="skills">
-        <div class="skill">
-            <i class="devicon-html5-plain"></i>
-            <p>HTML</p>
-        </div>
-
-        <div class="skill">
-            <i class="devicon-css3-plain"></i>
-            <p>CSS</p>
-        </div>
-
-        <div class="skill">
-            <i class="devicon-javascript-plain"></i>
-            <p>JavaScript</p>
-        </div>
-
-        <div class="skill">
-            <i class="devicon-cplusplus-plain"></i>
-            <p>C++</p>
-        </div>
-
-        <div class="skill">
-            <i class="devicon-python-plain"></i>
-            <p>Python</p>
-        </div>
-
-        <div class="skill">
-            <i class="fa-solid fa-code"></i>
-            <p>Data Stucture & Algorithms</p>
-        </div>
+        <div class="skill"><i class="devicon-html5-plain"></i><p>HTML</p></div>
+        <div class="skill"><i class="devicon-css3-plain"></i><p>CSS</p></div>
+        <div class="skill"><i class="devicon-javascript-plain"></i><p>JavaScript</p></div>
+        <div class="skill"><i class="devicon-cplusplus-plain"></i><p>C++</p></div>
+        <div class="skill"><i class="devicon-python-plain"></i><p>Python</p></div>
+        <div class="skill"><i class="devicon-git-plain"></i><p>Git</p></div>
+        <div class="skill"><i class="devicon-github-original"></i><p>GitHub</p></div>
+        <div class="skill"><i class="devicon-vscode-plain"></i><p>VS Code</p></div>
+        <div class="skill"><i class="fa-solid fa-code"></i><p>Data Structures & Algorithms</p></div>
     </div>
 </section>
 
-<section id="projects" class="section">
-    <h2>Projects</h2>
+<section id="backend" class="section reveal">
+    <h2>Learning Backend Development</h2>
+    <p class="about-text">I haven't shipped backend projects yet, so instead of showing demos, here is what I'm learning right now.</p>
 
-    <div class="project-card">
-        <h3>Portfolio Website</h3>
-        <p>Personal premium portfolio using HTML, CSS & JS.</p>
-        <a href="#">Live Demo</a>
+    <div class="learn">
+        <div class="learn-card">
+            <i class="fa-solid fa-server"></i>
+            <h3>Servers & APIs</h3>
+            <p>Building REST APIs and understanding how requests and responses work.</p>
+        </div>
+        <div class="learn-card">
+            <i class="fa-solid fa-database"></i>
+            <h3>Databases</h3>
+            <p>Learning SQL and how to store, query and design data.</p>
+        </div>
+        <div class="learn-card">
+            <i class="fa-solid fa-lock"></i>
+            <h3>Auth & Security</h3>
+            <p>Login systems, password hashing and keeping user data safe.</p>
+        </div>
     </div>
 
-    <div class="project-card">
-        <h3>DSA Practice</h3>
-        <p>Solved 40+ problems on LeetCode.</p>
-        <a href="https://leetcode.com/u/arup15037/" target="_blank">LeetCode Profile</a>
-    </div>
+    <a href="https://leetcode.com/u/arup15037/" target="_blank" class="btn ghost">See my LeetCode Profile</a>
 </section>
 
-<section id="contact" class="section dark">
+<section id="contact" class="section dark reveal">
     <h2>Contact</h2>
+    <p class="about-text">Send me a message and I'll get back to you.</p>
+<form id="contactForm" class="contact-form" action="https://formspree.io/f/xaeozgej" method="POST">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" placeholder="Your name" required>
+
+    <label for="method">How should I reply?</label>
+    <select id="method" name="method">
+        <option value="email">Email</option>
+        <option value="mobile">Mobile number</option>
+    </select>
+
+    <label for="contact" id="contactLabel">Email</label>
+    <input type="email" id="contact" name="email" placeholder="you@example.com" required>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+
+    <!-- hidden spam trap, leave empty -->
+    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+    <button type="submit" class="btn" id="sendBtn">Send message</button>
+    <p id="formStatus" class="form-status" role="status"></p>
+</form>
 
     <div class="socials">
-        <a href="https://www.linkedin.com/in/arup-mondal-b8641231b/" target="_blank">
-            <i class="fa-brands fa-linkedin-in"></i>
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/arup-mondal-b8641231b/" target="_blank" class="linkedin" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
         </a>
 
-        <a href="https://github.com/arup153/myportfolio" target="_blank">
-            <i class="fa-brands fa-github"></i>
+        <!-- GitHub -->
+        <a href="https://github.com/arup153/myportfolio" target="_blank" class="github" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
         </a>
 
-        <a href="https://www.instagram.com/arup15037/" target="_blank">
-            <i class="fa-brands fa-instagram"></i>
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/arup15037/" target="_blank" class="instagram" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
         </a>
 
-        <a href="https://www.facebook.com/arup.mondal.791064" target="_blank">
-            <i class="fa-brands fa-facebook-f"></i>
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/arup.mondal.791064" target="_blank" class="facebook" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
         </a>
 
-        <a href="mailto:arupm1552@gmail.com">
-            <i class="fa-solid fa-envelope"></i>
+        <!-- Email -->
+        <a href="mailto:arupm1552@gmail.com" class="mail" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 7 9 6 9-6"/></svg>
         </a>
     </div>
 </section>
+
+</main>
 
 <footer>
     <p>© 2026 Arup. All Rights Reserved.</p>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
